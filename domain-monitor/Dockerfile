@@ -21,7 +21,9 @@ RUN git clone --depth 1 --branch "${DOMAIN_MONITOR_REF}" \
     https://github.com/Hosteroid/domain-monitor.git /build
 
 WORKDIR /build
-RUN composer install --no-dev --optimize-autoloader --no-interaction
+# Upstream pins phpmailer ^6.8; every 6.x is blocked by Packagist security advisories. 7.x is API-compatible for this app.
+RUN composer require --no-update --no-interaction phpmailer/phpmailer:^7 \
+    && composer install --no-dev --optimize-autoloader --no-interaction
 
 FROM runtime_base
 
