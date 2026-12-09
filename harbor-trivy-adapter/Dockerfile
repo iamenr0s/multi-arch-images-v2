@@ -8,7 +8,7 @@ ARG TRIVY_VERSION=v0.69.3
 # Stage 1: builder — cross-compile scanner-trivy and download the Trivy binary
 # for the target arch.
 #
-FROM golang:1.27.5@sha256:37686fa81fa4501a1e0256f921bdf0a0bb0a6792a177a3f48800dad698666a3c AS builder
+FROM golang:1.27.5@sha256:6db9523eb7ed8157357b9730693b4f860d7b087b22b3beda68c31f222a90f3c4 AS builder
 
 ARG HARBOR_REF
 ARG TRIVY_ADAPTER_REF
