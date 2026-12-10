@@ -5,7 +5,7 @@ RUN apk add --no-cache git
 RUN git clone --depth 1 --branch ${POSTA_REF} https://github.com/goposta/posta /app
 
 # Stage 2: Build UI
-FROM node:26-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS ui-builder
+FROM node:26-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS ui-builder
 WORKDIR /app/web
 COPY --from=source /app/web/package.json /app/web/package-lock.json ./
 RUN npm ci
