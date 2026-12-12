@@ -1,4 +1,4 @@
-FROM registry.fedoraproject.org/fedora:46@sha256:9c08f5acc133e2bef82bfe7aacf840fd30ddc15d1ef060937cec3cfe64d75961
+FROM registry.fedoraproject.org/fedora:46@sha256:87603fbfc856974d9ba5a6670e9eb9232c8f6b92513f2fd8b2b74acf937f4d8a
 LABEL maintainer="iamenr0s"
 
 ARG BUILD_DATE
