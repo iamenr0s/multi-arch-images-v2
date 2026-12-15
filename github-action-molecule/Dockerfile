@@ -1,4 +1,4 @@
-FROM registry.fedoraproject.org/fedora:46@sha256:cda8523453ffb6078486edec029371cb72a065e14671407ead347f75ef887bf0
+FROM registry.fedoraproject.org/fedora:46@sha256:04cbd8d3411463ee8ee8f394393b4790f9d9004efb86b2eca7f4335b378a608b
 LABEL maintainer="iamenr0s"
 
 ARG BUILD_DATE
@@ -14,7 +14,8 @@ RUN dnf -y update; yum -y reinstall shadow-utils; \
  python3 -m venv /opt/venv; \
  /opt/venv/bin/python3 -m pip install --upgrade pip; \
  /opt/venv/bin/pip3 install --no-cache-dir -r requirements.txt; \
- /opt/venv/bin/python -m pip cache purge
+ /opt/venv/bin/python -m pip cache purge \
+ && yum clean all
 
 RUN useradd podman; \
  echo podman:10000:5000 > /etc/subuid; \
