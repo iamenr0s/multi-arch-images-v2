@@ -14,7 +14,8 @@ RUN dnf -y update; yum -y reinstall shadow-utils; \
  python3 -m venv /opt/venv; \
  /opt/venv/bin/python3 -m pip install --upgrade pip; \
  /opt/venv/bin/pip3 install --no-cache-dir -r requirements.txt; \
- /opt/venv/bin/python -m pip cache purge
+ /opt/venv/bin/python -m pip cache purge \
+ && yum clean all
 
 RUN useradd podman; \
  echo podman:10000:5000 > /etc/subuid; \
