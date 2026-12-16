@@ -8,7 +8,7 @@ ARG HARBOR_REF=v2.15.2
 # (Upstream replaced Redis with Valkey in v2.15.2; make/photon/redis/ is now
 # make/photon/valkey/.)
 #
-FROM docker.io/library/alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS fetcher
+FROM docker.io/library/alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS fetcher
 
 ARG HARBOR_REF
 
