@@ -1,4 +1,4 @@
-FROM registry.access.redhat.com/ubi8/ubi-minimal:latest@sha256:64314574ef27a82547752fb0a2a3512658eb4ead9a7367368b2be4432f771097
+FROM registry.access.redhat.com/ubi8/ubi-minimal:latest@sha256:5034109dae7dc4e823d73f62de5ee8ee93642c8c5285a93a107e4338d52571ff
 
 ENV LANG "en_US.UTF-8"
 ENV LANGUAGE "en_US:en"
