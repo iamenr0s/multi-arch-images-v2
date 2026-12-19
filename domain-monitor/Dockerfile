@@ -1,4 +1,4 @@
-FROM php:8.6-apache-bookworm@sha256:20558055c7f598a635528c360ee5c166bcc5909017359bfdc94f4f244f972599 AS runtime_base
+FROM php:8.6-apache-bookworm@sha256:705a34b1d8e634ebc58377be8747993553dfad5cdb9fbbd709cb4ec0aab3cb80 AS runtime_base
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
       libicu-dev libzip-dev libpng-dev libjpeg62-turbo-dev libfreetype6-dev \
