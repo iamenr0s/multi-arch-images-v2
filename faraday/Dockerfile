@@ -6,7 +6,7 @@ RUN apk add --no-cache git \
     && rm -f /app/.venv
 
 # Stage 2: Runtime
-FROM python:3.14-slim-bookworm@sha256:b295aff0442bf828c71e01c8e6f4eab2076635fd84acc31099132efda6baffb7
+FROM python:3.14-slim-bookworm@sha256:4d84f2ac464feeb211ba2fdc3e8766446938404b01ab71b16171404119d20b85
 ARG VERSION=dev
 ARG COMMIT=unknown
 ARG BUILD_DATE=unknown
