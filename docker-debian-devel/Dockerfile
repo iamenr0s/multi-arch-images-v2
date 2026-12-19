@@ -1,3 +1,3 @@
-FROM iamenr0s/baseimage:latest@sha256:25a7c1b8917a3e7d5f9598869c98c37ef226bb6f12a0406c98ec32cc27f8b909
+FROM iamenr0s/baseimage:latest@sha256:bc3a19a50df6959b31764c6d2e5f50c45bfb8eabd57a7391af96ef648a3a1177
 
 RUN apt-get -y update && apt-get install -y build-essential autoconf automake checkinstall git
